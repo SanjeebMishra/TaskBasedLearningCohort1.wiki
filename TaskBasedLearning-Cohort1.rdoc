@@ -21,4 +21,4 @@ What you learn
 4) Learn UART /RS232 / Putty interfaces
 
 
-Once you complete the above task, organize the wave forms in your personal GitHub Wiki; Send the link to me (Sanjeeb.mishra@gmail.com) for each of the above activities; I will give you the link to the next task and add you to working group
+**Once you complete the above task, organize the wave forms in your personal GitHub Wiki; Send the link to me (Sanjeeb.mishra@gmail.com) for each of the above activities; I will give you the link to the next task and add you to working group**
