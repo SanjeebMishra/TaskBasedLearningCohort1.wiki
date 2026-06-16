@@ -14,7 +14,8 @@ TASK
 2) Write "Hello World from Putty terminal to  UART Terminal  and receive in another terminal 
 3) Write "Hello World from Python to FTTH   and receive in another UART TerminalPUTTY
 
-What you learn 
+
+WHAT DID YOU LEARN 
 1)Basic Python usage
 2)I2C and SPI Protocol
 3)Command frame format on I2C /SPI 4) Reading the Data Sheet of the EEPROM and Memory commands 
