@@ -20,7 +20,8 @@ WHAT DID YOU LEARN
 1)Basic Python usage
 2)I2C and SPI Protocol
 3)Command frame format on I2C /SPI 4) Reading the Data Sheet of the EEPROM and Memory commands 
-4) Learn UART /RS232 / Putty interfaces
+4) Learn UART /RS232 / Putty interfaces,
+5) GitHub Account and Wiki usage
 
 
-**Once you complete the above task, organize the wave forms in your personal GitHub Wiki; Send the link to me (Sanjeeb.mishra@gmail.com) for each of the above activities; I will give you the link to the next task and add you to working group**
+**Once you complete the above task, organize the work you did witj pitures &  wave forms in your personal GitHub Wiki; Send the link to me (Sanjeeb.mishra@gmail.com) for each of the above activities; I will give you the link to the next task and add you to working group**
