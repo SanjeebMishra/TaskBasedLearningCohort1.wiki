@@ -1,4 +1,4 @@
-### Basic Lab Setup & Task List 1 ( cost approx Rs 1500)
+### Basic Lab Setup & Task List 1 ( cost approx Rs 1500) Duration: Max Man Days 10 or 1 Month ETA
 
 1. Bread Board, Vero Multi-meter -Soldering Iron -Soldering wire, Jumper wires ( all from Amazon ) 
 2. [Logic Analyser ](https://www.amazon.in/Logic-8-Channels-sampling-frequency-development/dp/B0F3P8668B/ref=asc_df_B0F3P8668B?mcid=9939ae4028cc3d27baf7eaa4c22cf9ae&tag=googleshopdes-21&linkCode=df0&hvadid=709963085684&hvpos=&hvnetw=g&hvrand=4167392886381271381&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9195044&hvtargid=pla-2438853771036&psc=1&hvocijid=4167392886381271381-B0F3P8668B-&hvexpln=0&gad_source=1)
