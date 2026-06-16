@@ -1,0 +1,1 @@
+Understand the circuits & Read the datasheet
