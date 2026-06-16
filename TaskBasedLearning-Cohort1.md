@@ -7,6 +7,7 @@ Or[Robotic ](https://roboticsdna.in/product/ch341a-usb-to-i2c-iic-spi-uart-ttl-i
 4. [I2C-based EEPROM ](https://robu.in/product/at24c256-i2c-interface-eeprom-memory-module/)
 5. [SPI-based Memory](https://robu.in/product/w25q32-large-capacity-flash-storage-module/) 
 6. [USB to UART 2 pcs ](https://quartzcomponents.com/products/cp2102-module-usb-2-0-to-uart-ttl-converter?variant=35142979190937&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=20393598841&gbraid=0AAAAACPPFdMsgAkaOmye2KqAK3ci9muYM&gclid=CjwKCAjw6MPRBhBTEiwAd-7Mr8D1VP5flDj4vKoauRaYJMng2A_zOOI93iNhx_CS-eW2lCnzm3NU_BoCQpsQAvD_BwE) 
+7.Logic Analyser Usage
 
 
 TASK 
