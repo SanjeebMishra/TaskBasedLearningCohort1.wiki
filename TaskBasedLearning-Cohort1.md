@@ -1,6 +1,6 @@
 ### Basic Lab Setup 
 1. Bread Board, Vero Multi-meter -Soldering Iron -Soldering wire
-2. 
+2. [Logic Analyser ](https://www.amazon.in/Logic-8-Channels-sampling-frequency-development/dp/B0F3P8668B/ref=asc_df_B0F3P8668B?mcid=9939ae4028cc3d27baf7eaa4c22cf9ae&tag=googleshopdes-21&linkCode=df0&hvadid=709963085684&hvpos=&hvnetw=g&hvrand=4167392886381271381&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9195044&hvtargid=pla-2438853771036&psc=1&hvocijid=4167392886381271381-B0F3P8668B-&hvexpln=0&gad_source=1)
 3. FTTH USB to UART, I2C Converter [Mouser](https://www.mouser.in/ProductDetail/FTDI/FT4232H-56Q-MINI-MDL?qs=u4lROS522ZWtkd9iq8DBzQ%3D%3D)
 Or[Robotic ](https://roboticsdna.in/product/ch341a-usb-to-i2c-iic-spi-uart-ttl-isp-adapter-epp-mem-parallel-port-converter/?src=google&kwd=&adgroup={adgroup}&device=c&campaign={campaign}&adgroup={adgroup}&keyword=&matchtype=&gad_source=1&gad_campaignid=22411741198&gbraid=0AAAAAC-xzeGOOkdamr1iwLhAmpN0r7UbB&gclid=CjwKCAjw6MPRBhBTEiwAd-7Mr1o4NopqQaGEFPuzAu5JK4eSh2BqO9UK1F0VgYR9OD23oWaZILNvtxoC5jsQAvD_BwE) 
 4. [I2C-based EEPROM ](https://robu.in/product/at24c256-i2c-interface-eeprom-memory-module/)
