@@ -7,7 +7,7 @@ Or[Robotic ](https://roboticsdna.in/product/ch341a-usb-to-i2c-iic-spi-uart-ttl-i
 4. [I2C-based EEPROM ](https://robu.in/product/at24c256-i2c-interface-eeprom-memory-module/)
 5. [SPI-based Memory](https://robu.in/product/w25q32-large-capacity-flash-storage-module/) 
 6. [USB to UART 2 pcs ](https://quartzcomponents.com/products/cp2102-module-usb-2-0-to-uart-ttl-converter?variant=35142979190937&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=20393598841&gbraid=0AAAAACPPFdMsgAkaOmye2KqAK3ci9muYM&gclid=CjwKCAjw6MPRBhBTEiwAd-7Mr8D1VP5flDj4vKoauRaYJMng2A_zOOI93iNhx_CS-eW2lCnzm3NU_BoCQpsQAvD_BwE) 
-7.Logic Analyser Usage
+
 
 
 TASK 
@@ -22,6 +22,7 @@ WHAT DID YOU LEARN
 3)Command frame format on I2C /SPI 4) Reading the Data Sheet of the EEPROM and Memory commands 
 4) Learn UART /RS232 / Putty interfaces,
 5) GitHub Account and Wiki usage
+6) Logic Analyser Usage
 
 
-**Once you complete the above task, organize the work you did witj pitures &  wave forms in your personal GitHub Wiki; Send the link to me (Sanjeeb.mishra@gmail.com) for each of the above activities; I will give you the link to the next task and add you to working group**
+**Once you complete the above task, organize the work you did with pictures &  wave forms in your personal GitHub Wiki; Send the link to me (Sanjeeb.mishra@gmail.com) for each of the above activities; I will give you the link to the next task and add you to the working group**
