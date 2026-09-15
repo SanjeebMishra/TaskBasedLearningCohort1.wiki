@@ -25,5 +25,7 @@ Typical implementations use roughly 300 µs and 900 µs pulses, although the act
 * Select the Board as Arduino nano and com port for serial
 
 * Run the following code to generate a single EV1527 pattern using Arduino(Observe on oscilloscope).
+[Arduino_EV1527.txt](https://github.com/user-attachments/files/32255300/Arduino_EV1527.txt)
+
 
 * This generates static pattern for 24 bit code= 0x3802063C
