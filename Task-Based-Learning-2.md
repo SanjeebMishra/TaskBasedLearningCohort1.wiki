@@ -29,3 +29,11 @@ Typical implementations use roughly 300 µs and 900 µs pulses, although the act
 
 
 * This generates static pattern for 24 bit code= 0x3802063C
+
+* Observe the encoded and decoded signal using a LA or oscilloscope 
+You can use the RF protocol to control Relay by decoding it with another Arduino ( or any redimade decoder ) 
+
+<img width="540" height="540" alt="image" src="https://github.com/user-attachments/assets/2656ebd2-8f01-43cb-bffe-c7085777f1b5" />
+
+ * A popular kit is below 
+https://www.amazon.in/Hexonix-Universal-Wireless-Receiver-Transmitter/dp/B0H7K16J61
