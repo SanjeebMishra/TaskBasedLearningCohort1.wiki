@@ -8,6 +8,9 @@
 
 Typical implementations use roughly 300 µs and 900 µs pulses, although the actual timing varies with the oscillator and implementation
 
+* The above baseband signal is then OOK modulated by 433.2 MHz
+> <img width="360" height="180" alt="image" src="https://github.com/user-attachments/assets/3b9109fc-9b9b-46a5-b467-713069a86546" />
+
 
 * FS1000A RF Module:
 > > Connect the FS1000A RF Module as follows for TX and RX.
