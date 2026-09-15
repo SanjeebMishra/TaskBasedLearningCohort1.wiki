@@ -6,6 +6,7 @@
 * The packet stucture of the baseband signal is as below
 > <img width="585" height="276" alt="image" src="https://github.com/user-attachments/assets/8d2b6a14-2c29-4741-a533-788de6f2b2c7" />
 
+Typical implementations use roughly 300 µs and 900 µs pulses, although the actual timing varies with the oscillator and implementation
 
 
 * FS1000A RF Module:
