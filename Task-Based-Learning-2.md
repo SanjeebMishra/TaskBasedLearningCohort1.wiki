@@ -18,3 +18,12 @@ Typical implementations use roughly 300 µs and 900 µs pulses, although the act
 > > Connect RX to the oscilloscope to verify the pattern
 
 <img width="1009" height="672" alt="image" src="https://github.com/user-attachments/assets/4ff2a743-f000-410f-960a-789c7ff7f2ae" />
+* Pattern Generation using Arduino:
+
+* Install Arduino IDE
+
+* Select the Board as Arduino nano and com port for serial
+
+* Run the following code to generate a single EV1527 pattern using Arduino(Observe on oscilloscope).
+
+* This generates static pattern for 24 bit code= 0x3802063C
